@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dharmender Kumar, Java backend engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f6f8;--ink:#10263b;--mute:#4d6378;--line:#c5d2dd;--hi:#0b62d6;--block:#10263b;--on:#f3f6f8;--tag:#ffd23f}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c1a28;--ink:#e7eef5;--mute:#9db1c4;--line:#29425a;--hi:#6cb0ff;--block:#173250;--on:#e7eef5}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif}
+main,nav,footer{max-width:62rem;margin:auto;padding-inline:1.25rem}
+a{color:var(--hi)}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding-block:1.25rem}
+nav b{margin-right:auto}
+nav a{color:var(--ink);text-decoration:none}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.5rem,7vw,4.8rem);font-weight:800;letter-spacing:-.02em;max-width:15ch}
+h2{font-size:2rem;margin-bottom:1.25rem}
+h3{font-size:1.2rem}
+section{padding-block:3.5rem;border-top:2px solid var(--line)}
+.hero{border:0;display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:end}
+.hero p{max-width:34rem;margin-block:1.25rem;color:var(--mute)}
+.hero img{width:15rem;height:18rem;object-fit:cover;border-radius:8rem 8rem 8px 8px}
+.btn{display:inline-block;background:var(--tag);color:#10263b;padding:.7rem 1.3rem;border-radius:6px;font-weight:600;text-decoration:none;margin-right:1rem}
+.row{display:grid;grid-template-columns:17rem 1fr;gap:1rem;padding-block:1.3rem;border-bottom:1px solid var(--line)}
+.row small{display:block;color:var(--mute)}
+.ai{background:var(--block);color:var(--on);border-radius:12px;padding:2rem;border:0}
+.ai p{max-width:42rem}
+dl{display:grid;grid-template-columns:12rem 1fr;gap:.6rem 1rem}
+dt{font-weight:600}
+footer{padding-block:3rem;border-top:2px solid var(--line)}
+@media(max-width:640px){.hero,.row,dl{grid-template-columns:1fr}.hero img{order:-1;width:9rem;height:11rem}}
+
+:root{--card:#fff;--glow:#0b62d622}
+@media(prefers-color-scheme:dark){:root{--bg:#07111f;--card:#0f2036;--glow:#6cb0ff26;--block:#102a4a}}
+body{background:radial-gradient(60rem 40rem at 80% -5%,var(--glow),transparent),var(--bg)}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);max-width:none;padding-inline:max(1.25rem,calc(50% - 30rem))}
+h1{font-size:clamp(2.8rem,8vw,5.8rem)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:3.5rem}
+.stats div{background:var(--card);padding:1.4rem}
+.stats strong{display:block;font:800 2.6rem 'Bricolage Grotesque',sans-serif;color:var(--hi)}
+.map{background:#081628;color:#e7eef5;border-radius:18px;padding:1.5rem;margin-bottom:3.5rem;box-shadow:0 30px 60px -30px #000a}
+.map svg{width:100%;min-width:640px;height:auto}
+.scroll{overflow-x:auto}
+.map path{fill:none;stroke:#6cb0ff;stroke-width:2;stroke-dasharray:6 8;animation:flow 1.4s linear infinite}
+.map g{cursor:pointer;outline:0}
+.map rect{fill:#102a4a;stroke:#37608c;rx:10px}
+.map g:hover rect,.map g:focus rect,.map g.on rect{fill:#ffd23f;stroke:#ffd23f}
+.map text{fill:#e7eef5;font:600 15px Figtree,sans-serif;text-anchor:middle}
+.map g:hover text,.map g:focus text,.map g.on text{fill:#10263b}
+#info{min-height:3.5rem;margin-top:1rem;color:#b9cbdd}
+@keyframes flow{to{stroke-dashoffset:-14}}
+@media(prefers-reduced-motion:reduce){.map path{animation:none}html{scroll-behavior:auto}}
+#work{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem}
+#work h2{grid-column:1/-1;margin:0}
+#work .row{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.5rem}
+#work .row:first-of-type{grid-column:1/-1;background:var(--block);color:var(--on)}
+#work .row:first-of-type small{color:#b9cbdd}
+#work small{margin-block:.4rem 1rem}
+
+:root{--bg:#f6f7f4;--ink:#10231f;--mute:#566963;--line:#10231f1f;--hi:#85621f;--card:#fff;--glow:#1f6f5c1a;--gold:#d9b779}
+@media(prefers-color-scheme:dark){:root{--bg:#081513;--ink:#ecefe9;--mute:#98ada6;--line:#ecefe91c;--hi:#d9b779;--card:#0f221f;--glow:#2f8f741f}}
+body{font-family:Manrope,system-ui,sans-serif;font-size:16px;line-height:1.75}
+main,footer{max-width:70rem;padding-inline:2rem}
+nav{backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-inline:max(2rem,calc(50% - 33rem));font-size:.9rem}
+h1,h2,h3,.stats strong,nav b{font-family:Fraunces,Georgia,serif;font-weight:300;letter-spacing:-.015em}
+h1{font-size:clamp(3rem,7.5vw,6.2rem);line-height:1.02;max-width:12ch}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-weight:500}
+section{padding-block:6rem;border-top:1px solid var(--line)}
+.hero{border:0;min-height:80vh;align-items:center;gap:4rem}
+.hero img{width:19rem;height:24rem;border-radius:4px;box-shadow:18px 18px 0 -1px var(--bg),18px 18px 0 0 var(--gold);filter:saturate(.8)}
+.btn{background:var(--ink);color:var(--bg);border-radius:2px;padding:.95rem 1.8rem}
+.stats{background:none;border:0;border-block:1px solid var(--line);border-radius:0;gap:0;margin-bottom:6rem}
+.stats div{background:none;padding:2.5rem 1.5rem 2.5rem 0}
+.stats strong{font-size:3.6rem;font-weight:300;color:var(--hi)}
+.map{background:linear-gradient(145deg,#12302a,#07120f);border:1px solid #d9b77940;border-radius:6px;padding:2.5rem;margin-bottom:2rem}
+.map path{stroke:#d9b779;stroke-width:1.2;stroke-dasharray:3 9}
+.map rect{fill:#ffffff08;stroke:#d9b77966;rx:3px}
+.map g:hover rect,.map g:focus rect,.map g.on rect{fill:var(--gold);stroke:var(--gold)}
+.map g:hover text,.map g:focus text,.map g.on text{fill:#07120f}
+.map text{font-family:Manrope,sans-serif;font-weight:400}
+#info{color:#c9b0b0}
+#work .row{border-radius:4px;padding:2rem}
+#work .row:first-of-type,.ai{background:linear-gradient(145deg,#12302a,#07120f);color:#ecefe9;border:1px solid #d9b77940}
+.ai{border-radius:6px;padding:3.5rem}
+#experience .row{padding-block:2rem}
+@media(max-width:640px){.hero{min-height:0}.hero img{width:11rem;height:14rem}main,footer{padding-inline:1.25rem}section{padding-block:3.5rem}.ai{padding:2rem}}
+
+:root,:root:root{color-scheme:dark;--bg:#030303;--ink:#fff0f0;--mute:#b5a3a3;--line:#ff2d2d30;--hi:#ff2d2d;--card:#0c0606cc;--block:#2a0508;--gold:#e10600}
+html{background:#030303}
+body{background:transparent}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+nav{background:#000000cc}
+.btn{background:linear-gradient(90deg,#ff2d2d,#8f0000);color:#030303;border-radius:40px}
+.hero img{box-shadow:0 0 60px #e1060090;border-radius:200px 200px 12px 12px}
+.map,.ai,#work .row:first-of-type{background:linear-gradient(145deg,#000000e6,#6b0000cc);border-color:#ff2d2d55;color:#fff0f0}
+#work .row,.map{backdrop-filter:blur(8px);border-radius:16px}
+.ai{border-radius:16px;box-shadow:0 0 80px -20px #e1060090}
+.map path{stroke:#ff2d2d}
+.map rect{stroke:#ff2d2d99;rx:10px}
+.map g:hover text,.map g:focus text,.map g.on text{fill:#030303}
+.map-img{display:block;width:100%;height:auto;margin:1.25rem 0 2rem;border-radius:12px;border:1px solid #ff2d2d55;box-shadow:0 0 60px -10px #e1060099}.sub{font:500 1rem Manrope,sans-serif;color:var(--mute);margin-bottom:.75rem}
+
+nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:none;padding:1rem max(1.25rem,calc(50% - 38rem));background:#000000cc}
+.logo{display:flex;align-items:center;gap:.6rem;font:400 1.15rem Fraunces,Georgia,serif;color:#fff;text-decoration:none}.logo em{color:#ff3b3b;font-style:normal}
+.mono{font:500 1.5rem Fraunces,serif;color:#ff2d2d;letter-spacing:-.08em;border:0}
+.pills{display:flex;gap:.3rem;flex-wrap:wrap}.pills a{padding:.5rem 1.1rem;border-radius:30px;font-size:.92rem;border:1px solid transparent;color:#eee}
+.pills a:hover{color:#ff6a6a}.pills a.cur{border-color:#ff2d2d88;background:#ff2d2d1f;box-shadow:0 0 18px #e1060055}.pills i,.avail i{display:inline-block;width:.45rem;height:.45rem;border-radius:50%;background:#ff2d2d;margin-right:.5rem;box-shadow:0 0 8px #ff2d2d}
+.talk{display:flex;align-items:center;gap:.5rem;padding:.55rem 1.2rem;border:1px solid #ff2d2d88;border-radius:30px;color:#fff!important;font-size:.92rem}
+.ic{width:1.3rem;height:1.3rem;flex:none;color:#ff4d4d}.ic.sm{width:1.05rem;height:1.05rem;color:currentColor}.ic.lg{width:2rem;height:2rem}
+main,footer{max-width:78rem}
+section.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:2rem 1rem;align-items:center;min-height:0;padding-block:3.5rem 3rem;border:0}
+.avail{display:inline-flex;align-items:center;padding:.4rem 1rem;border:1px solid #ff2d2d44;border-radius:30px;font-size:.88rem;background:#ff2d2d0d}.avail i{background:#27d65a;box-shadow:0 0 8px #27d65a}
+.hero h1{font:300 clamp(2.6rem,5vw,4.6rem)/1.06 Fraunces,Georgia,serif;max-width:none;margin:1.4rem 0 1.2rem;color:#f3efef}.hero h1 em{color:#e5232d;font-style:normal}
+.hero p{color:#b9aaaa;max-width:30rem;font-size:1.1rem;margin-block:0}
+.cta{display:flex;flex-wrap:wrap;gap:1rem;margin:2rem 0}.cta .btn{display:inline-flex;align-items:center;gap:.6rem;margin:0;border-radius:40px;padding:.9rem 1.7rem;font-weight:600;color:#fff;background:linear-gradient(90deg,#e5232d,#a30000);box-shadow:0 0 28px #e1060066}
+.cta .btn.ghost{background:none;border:1px solid #ff2d2d99;box-shadow:none}
+.tech{display:flex;flex-wrap:wrap;gap:1.5rem;color:#b9aaaa;font-size:.9rem}
+.diagram{position:relative;aspect-ratio:640/560;container-type:inline-size;width:100%}
+.diagram .lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ln{fill:none;stroke:#ff3b3b;stroke-width:1.6;stroke-dasharray:3 9;filter:drop-shadow(0 0 4px #ff2d2d);animation:flow 1.2s linear infinite}
+.hex{filter:drop-shadow(0 0 22px #ff2d2dcc)}
+.hub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;color:#fff;font:600 3.4cqw/1.1 Manrope,sans-serif;pointer-events:none}.hub svg{width:6.5cqw;margin-bottom:.5cqw}.hub b{display:block}
+.nd{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:1.4cqw;width:26.5cqw;padding:1.6cqw 1.6cqw;border:1px solid #ff2d2d66;border-radius:2cqw;background:linear-gradient(145deg,#2a0508d9,#0a0202d9);box-shadow:0 0 20px -4px #e1060099,inset 0 0 14px #ff2d2d22;font:500 2.5cqw/1.25 Manrope,sans-serif;color:#fff;transition:.2s}
+.nd:hover{border-color:#ff6a6a;box-shadow:0 0 34px #ff2d2daa}.nd small{font-size:.85em;color:#c9b0b0}.nd .ic{width:5cqw;height:5cqw}
+.nd.tall{flex-direction:column;width:19cqw;text-align:center;gap:.6cqw}
+.bar{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));border:1px solid #ff2d2d66;border-radius:18px;background:linear-gradient(90deg,#2a050855,#0a020255);box-shadow:0 0 40px -12px #e1060099}
+.bar>div{display:flex;align-items:center;gap:1rem;padding:1.4rem 1.6rem;border-right:1px solid #ff2d2d33}.bar>div:last-child{border:0}
+.bar p{margin:0;color:#fff;font-size:.9rem;line-height:1.35}.bar b{display:block;font:500 1.15rem Manrope,sans-serif}.bar span{color:#b9aaaa}
+@media(max-width:860px){section.hero{grid-template-columns:1fr}.pills{display:none}.nd{font-size:2.9cqw}}
+
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(21rem,1fr));gap:1.2rem}
+.proj h2,.proj .lead{grid-column:1/-1;margin:0}.proj .lead{color:var(--mute);max-width:46rem;margin-bottom:.6rem}
+.pc,.ic2{background:linear-gradient(160deg,#1a0508cc,#060202cc);border:1px solid #ff2d2d40;border-radius:16px;padding:1.6rem;transition:.25s;backdrop-filter:blur(8px)}
+.pc:hover,.ic2:hover{border-color:#ff2d2d99;box-shadow:0 0 36px -8px #e1060099;transform:translateY(-3px)}
+.pc.feat{background:linear-gradient(145deg,#000000e6,#6b0000cc)}
+.pt{display:flex;align-items:center;gap:1rem;margin-bottom:1rem}
+.ac{font:300 2.4rem Fraunces,serif;color:#ff2d2d;min-width:5.2rem;letter-spacing:-.02em;text-shadow:0 0 22px #e10600aa}
+.pc h3,.ic2 h3{font-size:1.15rem;color:#fff}.pt small{color:var(--mute);font-size:.82rem}
+.pc p,.ic2 p{color:#d6c8c8;font-size:.95rem;margin:0 0 .8rem}.ic2 p{margin:.5rem 0 0}
+.pc ul{margin:0;padding-left:1.1rem;color:#cdbcbc;font-size:.9rem}.pc li{margin-block:.3rem}.pc li::marker{color:#ff2d2d}
+
+#work.proj{grid-template-columns:repeat(3,1fr)}@media(max-width:1000px){#work.proj{grid-template-columns:repeat(2,1fr)}}@media(max-width:640px){#work.proj{grid-template-columns:1fr}}
+
+footer#contact{border:0;padding-block:2rem 4rem}
+.cta-box{border:1px solid #ff2d2d55;border-radius:22px;padding:clamp(1.8rem,5vw,4rem);background:linear-gradient(145deg,#000000e6,#6b0000cc);box-shadow:0 0 80px -20px #e1060099;backdrop-filter:blur(8px)}
+.eyebrow{display:inline-block;font:600 .78rem Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#ff4d4d;margin-bottom:1rem}
+.cta-box h2{font:300 clamp(2.2rem,5vw,3.8rem)/1.08 Fraunces,Georgia,serif;margin:0 0 1rem;max-width:18ch;color:#f3efef}.cta-box h2 em{color:#e5232d;font-style:normal}
+.cta-box>p{max-width:38rem;color:#d6c8c8;margin:0 0 2rem}
+.cgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-bottom:2rem}@media(max-width:700px){.cgrid{grid-template-columns:1fr}}
+.cgrid>*{display:flex;align-items:center;gap:1rem;padding:1.1rem 1.3rem;border:1px solid #ff2d2d44;border-radius:14px;background:#00000066;color:#fff;text-decoration:none;transition:.2s}
+.cgrid a:hover{border-color:#ff6a6a;box-shadow:0 0 28px -6px #ff2d2daa}
+.ci{width:1.5rem;height:1.5rem;color:#ff4d4d;flex:none}.cgrid small{display:block;color:#b9aaaa;font-size:.76rem;text-transform:uppercase;letter-spacing:.1em}.cgrid span{overflow-wrap:anywhere;font-size:.98rem}
+.open{display:inline-flex;align-items:center;padding:.5rem 1.1rem;border:1px solid #27d65a55;border-radius:30px;background:#27d65a12;font-size:.9rem;color:#e6ffee}
+.open i{width:.5rem;height:.5rem;border-radius:50%;background:#27d65a;box-shadow:0 0 10px #27d65a;margin-right:.6rem}
+
+.svc{background:linear-gradient(145deg,#000000e6,#6b0000cc);border:1px solid #ff2d2d55;border-radius:22px;padding:clamp(1.4rem,4vw,3rem);margin-bottom:3rem;box-shadow:0 0 80px -20px #e1060099;backdrop-filter:blur(8px)}
+.svc .eyebrow{display:flex;align-items:center;gap:.9rem;margin:0 0 .5rem;font:600 .9rem Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#ff4d4d}.svc .eyebrow b{width:2.6rem;height:2px;background:#ff4d4d;box-shadow:0 0 10px #ff2d2d}
+.svc h2{font:300 clamp(2rem,4vw,3rem)/1.1 Fraunces,Georgia,serif;margin:0 0 .6rem;color:#f3efef}.sub2{color:#cdbcbc;max-width:46rem;margin:0 0 2rem}
+.svc .scroll{overflow-x:auto}.svc svg{width:100%;min-width:700px;height:auto;display:block}
+.svc .cn{fill:none;stroke:#ff4d4d;stroke-width:1.6;stroke-dasharray:3 7;filter:drop-shadow(0 0 3px #ff2d2d);animation:flow 1.4s linear infinite}
+.svc .dt{fill:#ff4d4d;filter:drop-shadow(0 0 4px #ff2d2d)}.svc .ar{fill:#ff4d4d}
+.svc .sn{cursor:pointer;outline:0}.svc .sn rect{fill:#1a0508;stroke:#ff2d2d55;stroke-width:1.5;transition:.2s}
+.svc .sn.hi rect{fill:#3a0508;stroke:#ff4d4d;stroke-width:2.5;filter:drop-shadow(0 0 14px #ff2d2dcc)}
+.svc .sn:hover rect,.svc .sn:focus rect,.svc .sn.on rect{fill:#4a0a0e;stroke:#ff6a6a;filter:drop-shadow(0 0 12px #ff2d2daa)}
+.svc .ico{stroke:#ff4d4d}.svc .t1{fill:#fff;font:700 18px Manrope,sans-serif}.svc .t2{fill:#c9b0b0;font:400 12.5px Manrope,sans-serif}
+.svc .note{display:flex;align-items:center;gap:1rem;margin-top:1.5rem;min-height:2.5rem}.svc .note svg{width:1.6rem;min-width:0;flex:none}.svc .note i{width:1px;height:1.8rem;background:#ff2d2d66}.svc .note p{margin:0;color:#d6c8c8}
+@media(prefers-reduced-motion:reduce){.svc .cn{animation:none}}
+
+#work.proj .pc.ems{grid-column:1/-1;background:linear-gradient(145deg,#000000e6,#6b0000cc)}
+.tag{font:600 .68rem Manrope,sans-serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;padding:.2rem .6rem;border:1px solid #27d65a66;border-radius:20px;color:#a8f0bd;margin-left:.6rem;vertical-align:middle}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.3rem 0 1.1rem}
+.stp{padding:.45rem .9rem;border:1px solid #ff2d2d66;border-radius:30px;background:#ff2d2d14;font-size:.85rem;color:#fff}.arw{color:#ff4d4d}
+.pc.ems ul{columns:2;column-gap:2rem}@media(max-width:700px){.pc.ems ul{columns:1}}
+.ct{background:linear-gradient(145deg,#000000e6,#6b0000cc);border:1px solid #ff2d2d55;border-radius:22px;padding:clamp(1.4rem,4vw,3rem);box-shadow:0 0 80px -20px #e1060099;backdrop-filter:blur(8px)}
+.ct .eyebrow{display:flex;align-items:center;gap:.9rem;margin:0 0 .5rem}.ct .eyebrow b{width:2.6rem;height:2px;background:#ff4d4d;box-shadow:0 0 10px #ff2d2d}
+.ct h2{font:300 clamp(2rem,4vw,3rem)/1.1 Fraunces,Georgia,serif;margin:0 0 .6rem;color:#f3efef}
+.ct .scroll{overflow-x:auto}.ct svg{width:100%;min-width:700px;height:auto;display:block}
+.ct .cl{fill:none;stroke:#ff4d4d;stroke-width:1.5;stroke-dasharray:3 8;filter:drop-shadow(0 0 3px #ff2d2d);animation:flow 1.4s linear infinite}
+.ct .cs{cursor:pointer;outline:0}.ct .cs rect{fill:#1a0508;stroke:#ff2d2d66;stroke-width:1.5;transition:.2s}
+.ct .cs:hover rect,.ct .cs:focus rect,.ct .cs.on rect{fill:#4a0a0e;stroke:#ff6a6a;filter:drop-shadow(0 0 14px #ff2d2daa)}
+.ct .a1{fill:#ff4d4d;font:300 24px Fraunces,Georgia,serif;text-anchor:middle}.ct .a2{fill:#e7dada;font:500 12.5px Manrope,sans-serif;text-anchor:middle}
+.ct .tb{fill:#1a0508;stroke:#ff4d4d;stroke-width:2;filter:drop-shadow(0 0 10px #ff2d2d99)}.ct .win{fill:#ff2d2d55;stroke:#ff6a6a;stroke-width:1}
+.ct .bc{fill:#ff4d4d;filter:drop-shadow(0 0 8px #ff2d2d)}.ct .bcr{fill:none;stroke:#ff4d4d;transform-origin:460px 144px;animation:ping 2s ease-out infinite}
+.ct .pr{fill:none;stroke:#ff2d2d;stroke-opacity:.4;animation:glow 3s ease-in-out infinite}.ct .p2{animation-delay:1.5s}
+.ct .tl{fill:#fff;font:700 15px Manrope,sans-serif;letter-spacing:.2em;text-anchor:middle}.ct .ts{fill:#c9b0b0;font:400 12px Manrope,sans-serif;text-anchor:middle}
+.shared{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-top:1.2rem}.shared span{color:#ff4d4d;font:600 .78rem Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-right:.4rem}
+.shared b{font:500 .85rem Manrope,sans-serif;padding:.4rem .9rem;border:1px solid #ff2d2d55;border-radius:30px;background:#00000066}
+.ctinfo{margin:1.2rem 0 0;color:#d6c8c8;min-height:1.6rem}
+@keyframes ping{from{transform:scale(1);opacity:.9}to{transform:scale(4);opacity:0}}@keyframes glow{50%{stroke-opacity:.9}}
+@media(prefers-reduced-motion:reduce){.ct .cl,.ct .bcr,.ct .pr{animation:none}}
+.ct{margin-bottom:3rem}
+.ct .a1{text-anchor:start;fill:#fff;font:700 21px Manrope,sans-serif}.ct .a2{text-anchor:start}
+.ct .ci2{fill:none;stroke:#ff4d4d;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 4px #ff2d2d)}
+.ct .cs.main rect{stroke:#ff4d4d;stroke-width:2.5;filter:drop-shadow(0 0 14px #ff2d2dcc)}
+.ct .tw .tb{fill:url(#ctg)}.ct .rg{fill:none;stroke:#ff2d2d;stroke-opacity:.45}.ct .rg.dash{stroke-dasharray:4 7}
+.ct .wv{fill:none;stroke:#ff2d2d;stroke-width:2;stroke-linecap:round;stroke-dasharray:.1 7}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<script>
+(()=>{const c=document.getElementById('sky'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,R=Math.random;let w,h,S,N;
+function init(){w=c.width=innerWidth;h=c.height=innerHeight;
+S=Array.from({length:Math.min(900,w*h/1500)},(_,i)=>{const px=R()*w,band=i%2;return{x:px,y:band?h*.85-px*h*.7/w+(R()+R()+R()-1.5)*h*.16:R()*h,r:R()*1.2+.2,p:R()*7}});
+N=Array.from({length:Math.min(55,w/22)},()=>({x:R()*w,y:R()*h,a:R()*.3-.15,b:R()*.3-.15}))}
+function draw(t){x.fillStyle='#030303';x.fillRect(0,0,w,h);
+[['#e1060066',.25,.72],['#8f000066',.55,.48],['#ff2d2d2a',.8,.25]].forEach(([k,a,b])=>{const g=x.createRadialGradient(w*a,h*b,0,w*a,h*b,Math.max(w,h)*.35);g.addColorStop(0,k);g.addColorStop(1,'#0000');x.fillStyle=g;x.fillRect(0,0,w,h)});
+x.fillStyle='#fff';S.forEach(s=>{x.globalAlpha=.45+.45*Math.sin(t/900+s.p);x.fillRect(s.x,s.y,s.r,s.r)});x.globalAlpha=1;
+N.forEach((n,i)=>{if(!still){n.x=(n.x+n.a+w)%w;n.y=(n.y+n.b+h)%h}x.fillStyle='#ff3b3b';x.fillRect(n.x,n.y,2,2);
+for(const m of N.slice(i+1)){const d=Math.hypot(n.x-m.x,n.y-m.y);if(d<130){x.strokeStyle=`rgba(255,45,45,${(1-d/130)*.22})`;x.beginPath();x.moveTo(n.x,n.y);x.lineTo(m.x,m.y);x.stroke()}}});
+if(!still)requestAnimationFrame(draw)}
+init();draw(0);addEventListener('resize',()=>{init();if(still)draw(0)})})();
+</script>
+
+<nav><a class="logo" href="#top"><span class="mono">DK</span> Dharmender <em>Kumar</em></a><div class="pills"><a class="cur" href="#top"><i></i>Home</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div><a class="talk" href="mailto:kumardharm234@gmail.com">Let’s Talk <svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav>
+<main>
+<section class="hero" id="top"><div class="copy"><span class="avail"><i></i>Available for Opportunities</span><h1>I engineer the systems behind <em>complex operations.</em></h1><p>Senior Software Engineer building scalable backend systems with Java, Spring Boot and Microservices.</p><div class="cta"><a class="btn" href="#work">Explore My Work <svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="mailto:kumardharm234@gmail.com">Contact Me <svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></div><div class="tech"><span>Java</span><span>Spring Boot</span><span>RabbitMQ</span><span>MySQL</span><span>Docker</span><span>AWS</span></div></div><div class="diagram" role="img" aria-label="MCP Servers hub connected to Shopify, Warehouse, Fleet, Claude, Labour, Auth Service, RabbitMQ and Notifications"><svg class="lines" viewBox="0 0 640 560" aria-hidden="true"><defs><radialGradient id="hg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#ff4d4d"/><stop offset="1" stop-color="#5a0000"/></radialGradient><linearGradient id="hs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6a6a"/><stop offset="1" stop-color="#8f0000"/></linearGradient></defs><ellipse cx="320" cy="345" rx="170" ry="42" fill="none" stroke="#ff2d2d" stroke-opacity=".25"/><ellipse cx="320" cy="345" rx="110" ry="26" fill="none" stroke="#ff2d2d" stroke-opacity=".35"/><path d="M320 280V120" class="ln"/><path d="M320 280Q262 205 205 150" class="ln"/><path d="M320 280Q378 205 435 150" class="ln"/><path d="M320 280L188 290" class="ln"/><path d="M320 280L452 290" class="ln"/><path d="M320 280Q272 395 226 440" class="ln"/><path d="M320 280Q368 395 414 440" class="ln"/><path d="M320 280V466" class="ln"/><g class="hex"><path d="M320 218l58 32v66l-58 32-58-32v-66z" fill="url(#hg)" fill-opacity=".35" stroke="url(#hs)" stroke-width="2"/><path d="M262 250l58 32 58-32M320 282v66" fill="none" stroke="#ff6a6a" stroke-opacity=".5"/></g></svg><div class="hub"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="2"/><circle cx="12" cy="4" r="1.5"/><circle cx="5" cy="16" r="1.5"/><circle cx="19" cy="16" r="1.5"/><path d="M12 6v4M6.3 15l4-2M17.7 15l-4-2"/></svg><b>MCP<br>Servers</b></div><div class="nd tall" style="left:50.00%;top:13.39%"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3z"/><path d="M8 20v-6h8v6M8 17h8"/></svg><span>Warehouse<br>(WMS)</span></div><div class="nd " style="left:20.31%;top:26.79%"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 10h9.2L19 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg><span>Shopify<br><small>(WooCommerce)</small></span></div><div class="nd " style="left:80.00%;top:26.79%"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h11v9H2zM13 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="1.6"/><circle cx="16.5" cy="18" r="1.6"/></svg><span>Fleet<br><small>(FMS)</small></span></div><div class="nd " style="left:17.50%;top:51.79%"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V5a2 2 0 0 0-3-1zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/></svg><span>Claude<br><small>(LLM)</small></span></div><div class="nd " style="left:82.50%;top:51.79%"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6zM15.5 14.2c3 0 5.5 2 5.5 5.3"/></svg><span>Labour<br><small>(LMS)</small></span></div><div class="nd " style="left:23.44%;top:78.57%"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 5-5"/></svg><span>Auth Service</span></div><div class="nd " style="left:76.56%;top:78.57%"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg><span>Notifications</span></div><div class="nd " style="left:50.00%;top:88.39%"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20V10h3.5v10M11 20V5h3.5v15M16 20v-8h2.5v8"/></svg><span>RabbitMQ</span></div></div><div class="bar"><div><svg class="ic lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18v12H3zM9 8V5h6v3M3 13h18"/></svg><p><b>4.4+ Years</b><span>Experience</span></p></div><div><svg class="ic lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg><p><b>8+</b><span>Microservices</span></p></div><div><svg class="ic lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg><p><b>Java / Spring Boot</b><span>Core Expertise</span></p></div><div><svg class="ic lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-8 5.5 5.5 0 0 1 10.5 1A3.5 3.5 0 0 1 17 18z"/></svg><p><b>Production Systems</b><span>at Scale</span></p></div></div></section>
+
+<div class="stats"><div><strong>4+</strong>years in backend engineering</div><div><strong>50K+</strong>orders a month through integrations</div><div><strong>45%</strong>faster responses after splitting legacy modules</div><div><strong>60%</strong>less manual data entry</div></div><div class="ct" id="control-tower"><span class="eyebrow">Architecture <b></b></span><h2>Control Tower</h2><p class="sub2">Every product is its own microservice. The control tower layer sits in the middle and ties them together through central authentication, RabbitMQ events and MCP servers for Claude.</p><div class="scroll"><svg viewBox="0 0 920 480" role="group" aria-label="Control tower with WMS, FMS, AMS, TMS, PTL, LMS and EMS around it"><defs><linearGradient id="ctg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff2d2d" stop-opacity=".55"/><stop offset="1" stop-color="#4a0508" stop-opacity=".85"/></linearGradient></defs><path class="wv" style="opacity:0.55" d="M0 410C90 370 170 450 300 440S520 490 650 440S830 385 920 395"/><path class="wv" style="opacity:0.44" d="M0 422C90 382 170 462 300 452S520 502 650 452S830 397 920 407"/><path class="wv" style="opacity:0.33" d="M0 434C90 394 170 474 300 464S520 514 650 464S830 409 920 419"/><path class="wv" style="opacity:0.22" d="M0 446C90 406 170 486 300 476S520 526 650 476S830 421 920 431"/><ellipse class="rg dash" cx="460" cy="292" rx="220" ry="66"/><ellipse class="rg" cx="460" cy="292" rx="165" ry="50"/><ellipse class="rg" cx="460" cy="292" rx="115" ry="34"/><path class="cl" d="M460 98V140"/><circle class="bc" cx="460" cy="106" r="4"/><circle class="bc" cx="460" cy="130" r="4"/><path class="cl" d="M286 138C340 138 335 195 379 214"/><circle class="bc" cx="292" cy="138" r="4"/><circle class="bc" cx="379" cy="214" r="4"/><path class="cl" d="M634 138C580 138 585 195 541 214"/><circle class="bc" cx="628" cy="138" r="4"/><circle class="bc" cx="541" cy="214" r="4"/><path class="cl" d="M238 250C278 250 285 266 318 270"/><circle class="bc" cx="244" cy="250" r="4"/><circle class="bc" cx="318" cy="270" r="4"/><path class="cl" d="M682 250C642 250 635 266 602 270"/><circle class="bc" cx="676" cy="250" r="4"/><circle class="bc" cx="602" cy="270" r="4"/><path class="cl" d="M349 381C400 381 396 355 416 336"/><circle class="bc" cx="355" cy="381" r="4"/><circle class="bc" cx="416" cy="336" r="4"/><path class="cl" d="M571 381C520 381 524 355 504 336"/><circle class="bc" cx="565" cy="381" r="4"/><circle class="bc" cx="504" cy="336" r="4"/><g class="tw"><ellipse class="tb" cx="460" cy="282" rx="54" ry="13"/><ellipse class="tb" cx="460" cy="272" rx="40" ry="9"/><path class="tb" d="M441 202H479L486 270Q460 278 434 270Z"/><path class="tb" d="M422 188H498L488 204H432Z"/><path class="tb" d="M416 170H504L498 188H422Z"/><path class="win" d="M424 173H448L450 185H427ZM452 173H468V185H452ZM472 173H496L493 185H470Z"/><path class="tb" d="M428 170Q430 158 446 158Q448 146 460 146Q472 146 474 158Q490 158 492 170Z"/><circle class="bc" cx="460" cy="144" r="4"/><circle class="bcr" cx="460" cy="144" r="4"/></g><path class="tb" d="M338 303L358 284H562L582 303L562 322H358Z"/><path class="ci2" d="M372 296l11-6 11 6-11 6zM372 303l11 6 11-6M372 310l11 6 11-6"/><text class="tl" x="478" y="308">CONTROL TOWER</text><g class="cs main" tabindex="0" data-i="Putaway, picking, packing, dispatch and inventory, with store order sync."><rect x="357" y="30" width="206" height="68" rx="14"/><g class="ci2" transform="translate(379 46.0) scale(1.5)"><path d="M3 10l9-6 9 6v10H3zM8 20v-7h8v7M8 16h8"/></g><text class="a1" x="429" y="61.0">WMS</text><text class="a2" x="429" y="82.0">Warehouse Mgmt</text></g><g class="cs" tabindex="0" data-i="Vehicles and trips, shared with dispatch and transport."><rect x="634" y="101" width="188" height="64" rx="14"/><g class="ci2" transform="translate(656 115.0) scale(1.5)"><path d="M2 6h11v10H2zM13 10h5l3 3v3h-8"/><circle cx="6" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></g><text class="a1" x="706" y="130.0">FMS</text><text class="a2" x="706" y="151.0">Fleet Mgmt</text></g><g class="cs" tabindex="0" data-i="Asset records, allocation and history."><rect x="682" y="218" width="188" height="64" rx="14"/><g class="ci2" transform="translate(704 232.0) scale(1.5)"><path d="M12 2l4 2v5l-4 2-4-2V4zM7 12l4 2v5l-4 2-4-2v-5zM17 12l4 2v5l-4 2-4-2v-5z"/></g><text class="a1" x="754" y="247.0">AMS</text><text class="a2" x="754" y="268.0">Asset Mgmt</text></g><g class="cs" tabindex="0" data-i="Transport planning and shipment tracking."><rect x="571" y="349" width="193" height="64" rx="14"/><g class="ci2" transform="translate(593 363.0) scale(1.5)"><path d="M9 8a3.5 3.5 0 0 1 7 0c0 2.500-3.500 6-3.500 6S9 10.5 9 8zM6 19h11a2.5 2.5 0 0 0 0-5h-1"/><circle cx="4" cy="19" r="2"/></g><text class="a1" x="643" y="378.0">TMS</text><text class="a2" x="643" y="399.0">Transport Mgmt</text></g><g class="cs" tabindex="0" data-i="Part-load shipments sharing one truck."><rect x="156" y="349" width="193" height="64" rx="14"/><g class="ci2" transform="translate(178 363.0) scale(1.5)"><path d="M2 5h12v11H2zM14 9h4l3 4v3h-7M5 8v5M8 8v5M11 8v5"/><circle cx="6" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></g><text class="a1" x="228" y="378.0">PTL</text><text class="a2" x="228" y="399.0">Part Truck Load</text></g><g class="cs" tabindex="0" data-i="Shifts, attendance and task tracking."><rect x="50" y="218" width="188" height="64" rx="14"/><g class="ci2" transform="translate(72 232.0) scale(1.5)"><circle cx="9" cy="7" r="3.5"/><path d="M3 20v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3zM17 13h1a3 3 0 0 1 3 3v4h-3"/><circle cx="17" cy="9" r="2.5"/></g><text class="a1" x="122" y="247.0">LMS</text><text class="a2" x="122" y="268.0">Labour Mgmt</text></g><g class="cs" tabindex="0" data-i="In-house expenses with a multi-level approval hierarchy."><rect x="98" y="101" width="188" height="64" rx="14"/><g class="ci2" transform="translate(120 115.0) scale(1.5)"><ellipse cx="9" cy="13" rx="6" ry="2.500"/><path d="M3 13v7c0 3 12 3 12 0v-7M3 16.500c0 3 12 3 12 0M10 7v-2c0-3 11-3 11 0v10c0 1-2 2-4 2M10 5c0 3 11 3 11 0M21 10c0 1-2 2-4 2"/></g><text class="a1" x="170" y="130.0">EMS</text><text class="a2" x="170" y="151.0">Expense Mgmt</text></g></svg></div><div class="shared"><span>Shared layer</span><b>Central Auth</b><b>RabbitMQ</b><b>Notifications</b><b>MCP Servers</b></div><p class="ctinfo" id="ctinfo" aria-live="polite">Select a product to see what it does.</p></div><div class="svc"><span class="eyebrow">Services <b></b></span><h2>Explore the Services</h2><p class="sub2">Core services and integrations that power our software products, built with a modular and scalable architecture.</p><div class="scroll"><svg viewBox="0 0 1108 336" role="group" aria-label="Services map"><path class="cn" d="M260 52C292 52 292 162 329 162"/><path class="cn" d="M260 172C292 172 298 162 329 162"/><path class="cn" d="M444 83V124"/><path class="cn" d="M559 162C590 162 580 118 611 118"/><path class="cn" d="M559 52C590 52 580 118 611 118"/><path class="cn" d="M796 118C822 118 822 52 848 52"/><path class="cn" d="M796 118C822 118 822 172 848 172"/><path class="cn" d="M444 200V248"/><circle class="dt" cx="260" cy="52" r="4"/><circle class="dt" cx="260" cy="172" r="4"/><circle class="dt" cx="329" cy="162" r="4"/><circle class="dt" cx="559" cy="162" r="4"/><circle class="dt" cx="559" cy="52" r="4"/><circle class="dt" cx="611" cy="118" r="4"/><circle class="dt" cx="796" cy="118" r="4"/><circle class="dt" cx="848" cy="52" r="4"/><circle class="dt" cx="848" cy="172" r="4"/><circle class="dt" cx="444" cy="83" r="4"/><circle class="dt" cx="444" cy="200" r="4"/><path class="ar" d="M439 116l5 8 5-8zM439 240l5 8 5-8z"/><g class="sn" tabindex="0" data-i="Store orders sync in through Shopify and WooCommerce APIs: 50,000+ orders a month."><rect x="30" y="20" width="230" height="63" rx="14"/><g class="ico" transform="translate(50 35.5) scale(1.35)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 10h9.2L19 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></g><text class="t1" x="100" y="48.5">Shopify, Woo</text><text class="t2" x="100" y="68.5">E-commerce Integration</text></g><g class="sn" tabindex="0" data-i="Putaway, picking, packing, dispatch and inventory."><rect x="329" y="20" width="230" height="63" rx="14"/><g class="ico" transform="translate(349 35.5) scale(1.35)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6v10H3z"/><path d="M8 20v-6h8v6"/></g><text class="t1" x="399" y="48.5">Warehouse</text><text class="t2" x="399" y="68.5">Inventory & Stock Mgmt</text></g><g class="sn" tabindex="0" data-i="Vehicles, trips, shifts and task tracking."><rect x="848" y="20" width="230" height="63" rx="14"/><g class="ico" transform="translate(868 35.5) scale(1.35)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h11v9H2zM13 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="1.6"/><circle cx="16.5" cy="18" r="1.6"/></g><text class="t1" x="918" y="48.5">Fleet, Labour</text><text class="t2" x="918" y="68.5">Operations Management</text></g><g class="sn" tabindex="0" data-i="MCP servers connect our software to Claude, so users can work with it through chat."><rect x="30" y="140" width="230" height="63" rx="14"/><g class="ico" transform="translate(50 155.5) scale(1.35)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.600-.6 6.4-2.4 7-7z"/><path d="M19 3v4M17 5h4"/></g><text class="t1" x="100" y="168.5">Claude</text><text class="t2" x="100" y="188.5">AI / LLM Integration</text></g><g class="sn hi" tabindex="0" data-i="Built for our software products and added to Claude as plugins."><rect x="329" y="124" width="230" height="76" rx="14"/><g class="ico" transform="translate(349 146.0) scale(1.35)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 12.5l9 5 9-5M3 16.5l9 5 9-5"/></g><text class="t1" x="399" y="159.0">MCP Servers</text><text class="t2" x="399" y="179.0">AI Integration Layer</text></g><g class="sn" tabindex="0" data-i="Async messaging between services raised throughput by 35%."><rect x="611" y="86" width="185" height="63" rx="14"/><g class="ico" transform="translate(631 101.5) scale(1.35)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20V10h3.5v10M11 20V5h3.5v15M16 20v-8h2.5v8"/></g><text class="t1" x="681" y="114.5">RabbitMQ</text><text class="t2" x="681" y="134.5">Message Broker</text></g><g class="sn" tabindex="0" data-i="WhatsApp, email, SMS and push messages."><rect x="848" y="140" width="230" height="63" rx="14"/><g class="ico" transform="translate(868 155.5) scale(1.35)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></g><text class="t1" x="918" y="168.5">Notifications</text><text class="t2" x="918" y="188.5">Event-driven Alerts</text></g><g class="sn" tabindex="0" data-i="Spring Security and JWT sign-in with role-based access."><rect x="309" y="248" width="270" height="68" rx="14"/><g class="ico" transform="translate(329 266.0) scale(1.35)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 5-5"/></g><text class="t1" x="379" y="279.0">Auth Service</text><text class="t2" x="379" y="299.0">Authentication & Authorization</text></g></svg></div><div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="#ff4d4d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 12.5l9 5 9-5M3 16.5l9 5 9-5"/></svg><i></i><p id="info" aria-live="polite">Built for our software products and added to Claude as plugins.</p></div></div><section id="work" class="proj"><h2>Projects I have built</h2><p class="lead">Seven products on a shared microservices platform. Each one is a separate Spring Boot service that talks to the others through REST APIs and RabbitMQ.</p><article class="pc feat"><div class="pt"><span class="ac">WMS</span><div><h3>Warehouse Management System</h3><small>Spring Batch · RabbitMQ · MySQL</small></div></div><p>The core warehouse platform that runs day-to-day floor operations, from the moment stock arrives to the moment an order leaves.</p><ul><li>Putaway, picking, packing, dispatch and inventory modules</li><li>Shopify and WooCommerce order sync, 50,000+ orders a month</li><li>Spring Batch jobs for bulk processing, RabbitMQ for async events between services</li></ul></article><article class="pc"><div class="pt"><span class="ac">FMS</span><div><h3>Fleet Management System</h3><small>Spring Boot · REST APIs · Microservices</small></div></div><p>Keeps the fleet organised: which vehicle is where, on which trip, and what it is carrying.</p><ul><li>Vehicle master and trip management APIs</li><li>Trip status updates shared with the warehouse and dispatch flow</li><li>Built as an independent microservice behind central authentication</li></ul></article><article class="pc"><div class="pt"><span class="ac">AMS</span><div><h3>Asset Management System</h3><small>Spring Boot · MySQL</small></div></div><p>Tracks company assets through their life, from registration to allocation and return.</p><ul><li>I built the complete backend of the AMS</li><li>Asset records, allocation and history through REST APIs</li><li>Role-based access through the central auth service</li></ul></article><article class="pc"><div class="pt"><span class="ac">TMS</span><div><h3>Transport Management System</h3><small>Spring Boot · REST APIs · RabbitMQ</small></div></div><p>Plans and tracks outbound and inbound transport so shipments reach the right place on time.</p><ul><li>Transport planning and shipment tracking APIs</li><li>Links with WMS dispatch and FMS vehicles and trips</li><li>Event-driven status updates over RabbitMQ</li></ul></article><article class="pc"><div class="pt"><span class="ac">PTL</span><div><h3>Part Truck Load</h3><small>Spring Boot · REST APIs · MySQL</small></div></div><p>Handles shipments that do not need a full truck, so several consignments can share one vehicle and cost less to move.</p><ul><li>Part-load shipment booking and truck space allocation</li><li>Combines multiple consignments onto a single trip</li><li>Works with TMS and FMS for trip planning, vehicles and tracking</li></ul></article><article class="pc"><div class="pt"><span class="ac">LMS</span><div><h3>Labour Management System</h3><small>Spring Boot · REST APIs</small></div></div><p>Shift, attendance and task tracking for warehouse staff.</p><ul><li>Shift planning and attendance records</li><li>Task assignment and completion tracking</li><li>Reports for supervisors on staff activity</li></ul></article><article class="pc ems"><div class="pt"><span class="ac">EMS</span><div><h3>Expense Management System <em class="tag">In-house</em></h3><small>Spring Boot · REST APIs · MySQL · Spring Security</small></div></div><p>An in-house system for raising, approving and settling employee expenses, with a configurable approval hierarchy so every claim reaches the right person in the right order.</p><div class="chain" aria-label="Approval hierarchy"><span class="stp">Employee submits</span><span class="arw">→</span><span class="stp">Reporting manager</span><span class="arw">→</span><span class="stp">Department head</span><span class="arw">→</span><span class="stp">Finance</span><span class="arw">→</span><span class="stp">Payment</span></div><ul><li>Expense claims with bills attached, tracked from submission to payment</li><li>Multi-level approval hierarchy, with each level approving or rejecting in turn</li><li>Role-based approvals through the central auth service</li><li>Approval and rejection alerts sent through the notification service</li></ul></article></section>
+
+<section id="integrations" class="proj"><h2>Integrations I developed</h2><div class="ic2"><h3>Shopify and WooCommerce</h3><p>Store orders sync into the WMS automatically through their APIs. 50,000+ orders a month with no manual entry.</p></div><div class="ic2"><h3>Claude through MCP servers</h3><p>MCP servers built for our software products and added to Claude as plugins, so users can work with WMS, FMS and others through chat.</p></div><div class="ic2"><h3>Airtel billing</h3><p>Integration with Airtel billing built for the MIS portal and REST APIs at Altruist Technologies.</p></div><div class="ic2"><h3>WhatsApp, email, SMS and push</h3><p>One event-driven notification service sending all four channels, using RabbitMQ, AWS SNS and Firebase.</p></div><div class="ic2"><h3>AWS services</h3><p>File storage and messaging on AWS, using S3 and SNS.</p></div><div class="ic2"><h3>Excel and CSV bulk upload</h3><p>A reusable upload framework on Apache POI used in 3+ products. Cut manual data entry by 60%.</p></div></section>
+<section id="platform" class="proj"><h2>Shared platform work</h2><div class="ic2"><h3>Central authentication</h3><p>Spring Security and JWT. One sign-in with role-based access for every microservice. 30% fewer unauthorized access incidents.</p></div><div class="ic2"><h3>Async messaging</h3><p>RabbitMQ between services raised throughput by 35%.</p></div><div class="ic2"><h3>Legacy module split</h3><p>Breaking legacy modules into services made responses 45% faster.</p></div></section>
+
+<section class="ai">
+<h2>Connecting software to AI</h2>
+<p>I built MCP servers for our software products and connected them to Claude as plugins, so users can work with them through chat. I also use n8n, GitHub Copilot, ChatGPT and Claude.</p>
+</section>
+
+<section id="experience">
+<h2>Experience and education</h2>
+<div class="row"><h3>Apollo Supply Chain<small>April 2024 to now</small></h3><p>Senior Software Engineer. I design microservices, review code and mentor engineers.</p></div>
+<div class="row"><h3>Altruist Technologies<small>July 2022 to April 2024</small></h3><p>Junior Software Engineer. MIS portal, REST APIs and Airtel billing integration.</p></div>
+<div class="row"><h3>Chandigarh University<small>Expected December 2026</small></h3><p>Bachelor of Computer Applications.</p></div>
+<div class="row"><h3>H.P. Takniki Shiksha Board<small>2019 to 2022</small></h3><p>Diploma in Computer Science and Engineering, CGPA 7.28.</p></div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<dl>
+<dt>Backend</dt><dd>Java 8/17/21, Spring Boot, Spring Security, Spring Batch, WebFlux, Hibernate, WebSocket, STOMP</dd>
+<dt>Data and messaging</dt><dd>MySQL, Redis, RabbitMQ</dd>
+<dt>Cloud and tools</dt><dd>AWS (S3, SNS), Docker, CI/CD, JUnit, Git</dd>
+<dt>Frontend</dt><dd>React, JavaScript, HTML, CSS</dd>
+</dl>
+</section>
+</main>
+<footer id="contact"><div class="cta-box"><span class="eyebrow">Have a project or opportunity?</span><h2>Let’s build something that <em>scales.</em></h2><p>I’m always open to meaningful engineering challenges, exciting projects and opportunities to build impactful backend systems.</p><div class="cgrid"><a href="mailto:kumardharm234@gmail.com"><svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><small>Email</small>kumardharm234@gmail.com</span></a><a href="tel:+917580052613"><svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span><small>Phone</small>+91 75800 52613</span></a><div><svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>Location</small>Gurugram, Haryana, India</span></div><a href="https://www.linkedin.com/in/dharmenderkumar-dev/"><svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9v10M5 5v.01M10 19v-6a3 3 0 0 1 6 0v6M10 9v10"/></svg><span><small>LinkedIn</small>dharmenderkumar-dev</span></a></div><span class="open"><i></i>Open to opportunities</span></div></footer>
+<script>
+document.querySelectorAll('.svc .sn').forEach(g=>{const f=()=>{document.querySelectorAll('.svc .sn').forEach(x=>x.classList.toggle('on',x===g));document.getElementById('info').textContent=g.dataset.i};g.onclick=g.onfocus=g.onmouseenter=f})
+</script>
+<script>
+document.querySelectorAll('.ct .cs').forEach(g=>{const f=()=>{document.querySelectorAll('.ct .cs').forEach(x=>x.classList.toggle('on',x===g));document.getElementById('ctinfo').textContent=g.dataset.i};g.onclick=g.onfocus=g.onmouseenter=f})
+</script>
+</body>
+</html>
